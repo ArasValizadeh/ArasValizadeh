@@ -174,7 +174,7 @@ I help run courses and publish classroom material so students (and anyone curiou
 
 <br />
 
-Open to research collaborations, teaching projects, and backend / ML work.
+Open to research collaborations, teaching projects, and Vision / ML work.
 
 <br />
 
