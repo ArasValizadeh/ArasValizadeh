@@ -172,6 +172,7 @@ I help run courses and publish classroom material so students (and anyone curiou
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aras-valizadeh-6216b1170)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArasValizadeh)
+[![Website](https://img.shields.io/badge/Website-arasvalizadeh.github.io-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://arasvalizadeh.github.io/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=hXckiacAAAAJ&hl=en)
 [![Email](https://img.shields.io/badge/arasvalizadeh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arasvalizadeh@gmail.com)
 
