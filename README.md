@@ -1,22 +1,24 @@
+<!-- Animated header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24&height=180&section=header&text=Aras%20Valizadeh&fontSize=42&fontAlignY=35&desc=Computer%20Engineering%20%C2%B7%20SBU&descAlignY=55&descSize=16&animation=fadeIn&fontColor=ffffff" width="100%" />
+</div>
+
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=Hi%2C+I'm+Aras+Valizadeh;ML+%C2%B7+Neuro-Fuzzy+%C2%B7+Computer+Vision)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=70&lines=Hi%2C+I'm+Aras+Valizadeh;Machine+Learning+%C2%B7+Neuro-Fuzzy+%C2%B7+Computer+Vision)](https://git.io/typing-svg)
 
 **Computer Engineering student at Shahid Beheshti University (SBU) · Tehran, Iran**
 
 I work across **machine learning**, **neuro-fuzzy systems**, and **computer vision**, and I care a lot about making CS education open and usable for others.
 
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24&height=100&section=header" width="100%" />
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 </div>
 
 ---
 
 <details open>
-<summary><h3>About me</h3></summary>
-
+<summary><strong>About me</strong></summary>
 <br />
 
 - Ranked **362** nationally in the Iranian university entrance exam
@@ -27,11 +29,10 @@ I work across **machine learning**, **neuro-fuzzy systems**, and **computer visi
 
 </details>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <details open>
-<summary><h3>Research</h3></summary>
-
+<summary><strong>Research</strong></summary>
 <br />
 
 <table>
@@ -64,11 +65,10 @@ Modular, OCR-agnostic framework for detecting complex tables in Persian document
 
 </details>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <details open>
-<summary><h3>Featured projects</h3></summary>
-
+<summary><strong>Featured projects</strong></summary>
 <br />
 
 | Project | What it is |
@@ -76,63 +76,99 @@ Modular, OCR-agnostic framework for detecting complex tables in Persian document
 | [![GRIFFIN](https://img.shields.io/badge/GRIFFIN-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArasValizadeh/GRIFFIN) | Neuro-fuzzy inference systems in PyTorch |
 | [![AliBabaProject](https://img.shields.io/badge/AliBabaProject-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://github.com/ArasValizadeh/AliBabaProject) | Flight-ticket app — Flutter frontend + Java backend (course project, 126/100) |
 | [![sudoku-vision-solver](https://img.shields.io/badge/sudoku--vision--solver-FF6F00?style=for-the-badge&logo=opencv&logoColor=white)](https://github.com/ArasValizadeh/sudoku-vision-solver) | Vision pipeline: photo → OCR repair → Sudoku solve |
-| [![MIPS-Pipeline](https://img.shields.io/badge/MIPS--Pipeline-800080?style=for-the-badge&logo=verilog&logoColor=white)](https://github.com/ArasValizadeh/MIPS-Pipeline) | Pipelined MIPS CPU in Verilog |
+| [![MIPS-Pipeline](https://img.shields.io/badge/MIPS--Pipeline-7B2D8E?style=for-the-badge&logo=intel&logoColor=white)](https://github.com/ArasValizadeh/MIPS-Pipeline) | Pipelined MIPS CPU in Verilog |
 | [![FaceRecognition-PCA](https://img.shields.io/badge/FaceRecognition--PCA-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/ArasValizadeh/FaceRecognition-PCA) | Face recognition with PCA (linear algebra) |
 
 </details>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <details open>
-<summary><h3>Teaching & open materials</h3></summary>
-
+<summary><strong>Teaching & open materials</strong></summary>
 <br />
 
 I help run courses and publish classroom material so students (and anyone curious) can learn without a paywall.
 
 <p align="center">
-
-[![Introduction to Python](https://img.shields.io/badge/Introduction%20to%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/ArasValizadeh/Introduction-to-Python)
-[![Introduction to NumPy](https://img.shields.io/badge/Introduction%20to%20NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://github.com/ArasValizadeh/Introduction-to-NumPy)
-[![Introduction to Pandas](https://img.shields.io/badge/Introduction%20to%20Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://github.com/ArasValizadeh/Introudction-to-Pandas)
-[![Advanced Python](https://img.shields.io/badge/Advanced%20Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)](https://github.com/ArasValizadeh/Advanced-Python)
-[![ML / AI TA course materials](https://img.shields.io/badge/ML%20%2F%20AI%20TA%20course%20materials-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://github.com/ArasValizadeh/ML-TA-CourseMaterial)
-[![Hands-On Machine Learning summaries](https://img.shields.io/badge/Hands--On%20ML%20summaries-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://github.com/ArasValizadeh/SummaryOfHandsOnMachineLearning)
-
+  <a href="https://github.com/ArasValizadeh/Introduction-to-Python"><img src="https://img.shields.io/badge/Introduction%20to%20Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Introduction to Python" /></a>
+  <a href="https://github.com/ArasValizadeh/Introduction-to-NumPy"><img src="https://img.shields.io/badge/Introduction%20to%20NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="Introduction to NumPy" /></a>
+  <a href="https://github.com/ArasValizadeh/Introudction-to-Pandas"><img src="https://img.shields.io/badge/Introduction%20to%20Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Introduction to Pandas" /></a>
+  <a href="https://github.com/ArasValizadeh/Advanced-Python"><img src="https://img.shields.io/badge/Advanced%20Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Advanced Python" /></a>
+  <a href="https://github.com/ArasValizadeh/ML-TA-CourseMaterial"><img src="https://img.shields.io/badge/ML%20%2F%20AI%20TA%20course%20materials-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="ML / AI TA course materials" /></a>
+  <a href="https://github.com/ArasValizadeh/SummaryOfHandsOnMachineLearning"><img src="https://img.shields.io/badge/Hands--On%20ML%20summaries-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Hands-On Machine Learning summaries" /></a>
 </p>
 
 </details>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <details open>
-<summary><h3>Stack I use most</h3></summary>
-
+<summary><strong>Stack I use most</strong></summary>
 <br />
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=python,pytorch,numpy,pandas,java,cpp,c,flutter,dart,mysql,git&theme=dark)](https://skillicons.dev)
+<!-- Reliable Devicon icons (skillicons was dropping NumPy / Pandas) -->
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="48" alt="Java" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="48" alt="C" />
+</p>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="48" alt="Flutter" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="48" alt="Dart" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="48" alt="SQL" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git" />
+</p>
 
-<br />
-
-`Python` · `PyTorch` · `NumPy` · `Pandas` · `Jupyter` · `Java` · `C++` · `C` · `Flutter` / `Dart` · `Verilog` · `SQL` · `Git`
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Verilog-7B2D8E?style=for-the-badge&logo=intel&logoColor=white" alt="Verilog" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
 </div>
 
 </details>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 <details open>
-<summary><h3>Connect</h3></summary>
-
+<summary><strong>Connect</strong></summary>
 <br />
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aras-valizadeh-6216b1170)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArasValizadeh)
+[![Email](https://img.shields.io/badge/arasvalizadeh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arasvalizadeh@gmail.com)
+
+<br />
 
 **Tehran, Iran**
 
@@ -142,8 +178,12 @@ Open to research collaborations, teaching projects, and backend / ML work.
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF&height=120&section=footer&text=&fontSize=0" width="100%" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=8B949E&center=true&vCenter=true&width=520&lines=Thanks+for+stopping+by!;Let's+build+something+together)](https://git.io/typing-svg)
 
 </div>
 
 </details>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24&height=120&section=footer&animation=fadeIn" width="100%" />
+</div>
